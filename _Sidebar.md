@@ -1,4 +1,4 @@
-![](https://www.spigotmc.org/data/resource_icons/99/99347.jpg?1642637847)
+![](https://sm.ms/image/S6yEeVgzFDTuNL2)
 
 # Other links
 
