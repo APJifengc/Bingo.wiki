@@ -1,4 +1,4 @@
-![](https://sm.ms/image/S6yEeVgzFDTuNL2)
+![](https://s2.loli.net/2022/01/22/S6yEeVgzFDTuNL2.png)
 
 # Other links
 
