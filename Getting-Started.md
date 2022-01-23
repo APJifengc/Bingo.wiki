@@ -1,6 +1,6 @@
-# Setup with Gradle
-
 ![](https://img.shields.io/github/v/release/apjifengc/bingo)
+
+# Setup with Gradle
 
 ```groovy
 repositories {
